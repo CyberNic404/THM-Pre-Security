@@ -3,6 +3,20 @@ Introduction on how to stat your cyber secity jouney by  undestand how computers
 
 <h1> Module 1: Introduction to Cyber Security </h1>
   <h2> Offensive Security Intro </h2>
+    <h3> Hack your first website (legally in a safe environment) and experience an ethical hacker's job. </h3>
+    <h4> Task 1: Think like a Hacker! </h4>
+      <img width="1568" height="615" alt="image" src="https://github.com/user-attachments/assets/1132dc27-3757-4714-8db6-40041ed481ef" />
+      <img width="1557" height="616" alt="image" src="https://github.com/user-attachments/assets/4b25de8e-a021-4fe4-911f-d71f5d789bf2" />
+
+  <h4> Task 2: Starting the Lab. </h4>
+
+
+
+
+
+
+
+  
   <h2> Defensive Security Intro </h2>
   <h2> Careers in Cyber </h2>
  
